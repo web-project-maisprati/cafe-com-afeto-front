@@ -2,7 +2,7 @@
 Aplicação web desenvolvida para facilitar a organização de doações e a divulgação de ações sociais da ONG Café Com Afeto.
 
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
 O Café Com Afeto é um projeto desenvolvido durante a formação da +PraTi, com o objetivo de colocar em prática e consolidar os conhecimentos adquiridos ao longo do curso, por meio do desenvolvimento de uma aplicação web em equipe. Embora tenha surgido como um projeto acadêmico, a solução foi idealizada considerando as necessidades reais de uma ONG, que enfrentava dificuldades na organização das doações e na divulgação de suas ações sociais.
 
@@ -11,7 +11,7 @@ Atualmente, esses processos eram realizados principalmente por meio de conversas
 <img width="1888" height="857" alt="image" src="https://github.com/user-attachments/assets/fad230a7-27eb-4b58-b6fe-67a6c502b3b0" />
 
 
-## 🚀 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - React
 - Vite
@@ -20,7 +20,7 @@ Atualmente, esses processos eram realizados principalmente por meio de conversas
 - Fetch API
 - Algumas libs do React
 
-## ⚙️ Pré-requisitos
+## Pré-requisitos
 
 Antes de começar, você precisará ter instalado:
 
@@ -28,7 +28,7 @@ Antes de começar, você precisará ter instalado:
 - npm
 - [Git](https://git-scm.com/)
 
-## 💻 Como executar o projeto
+## Como executar o projeto
 
 ### 1. Clone o repositório
 
@@ -65,11 +65,11 @@ Em ambiente de produção, a variável VITE_API_URL deve ser configurada nas var
 npm run dev
 ```
 
-A aplicação estará disponível no endereço informado pelo Vite, geralmente:
+A aplicação estará disponível no endereço informado pelo Vite, por padrão geralmente:
 
 http://localhost:5173
 
-## 🏗️ Build de produção
+## Build de produção
 
 Para gerar os arquivos otimizados para produção:
 
@@ -83,7 +83,7 @@ Para visualizar a versão de produção localmente:
 npm run preview
 ```
 
-## 🌐 Aplicação publicada
+## Aplicação publicada
 
 Acesse a aplicação:
 
@@ -94,7 +94,7 @@ Acesse a aplicação:
 </p>
 
 
-<h2>👥 Nossa equipe</h2>
+<h2>Time do Projeto +PraTi</h2>
 
 <table>
   <tr>
